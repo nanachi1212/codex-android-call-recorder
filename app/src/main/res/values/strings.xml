@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">偵測電話狀態、LINE 通話視窗與來電通知，在通話期間使用麥克風並將錄音存於手機。可隨時停用此服務。</string>
+</resources>
